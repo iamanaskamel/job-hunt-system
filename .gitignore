@@ -1,0 +1,20 @@
+# Credentials (never commit)
+scripts/credentials.json
+scripts/token.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

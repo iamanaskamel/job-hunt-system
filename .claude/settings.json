@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python3 scripts/*)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(curl * | bash)"
+    ]
+  },
+  "settings": {
+    "model": "claude-sonnet-4-6"
+  }
+}

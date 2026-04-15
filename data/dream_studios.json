@@ -1,0 +1,26 @@
+[
+  {
+    "id": "random-studio",
+    "name": "Random Studio",
+    "url": "https://randomstudio.co",
+    "country": "NL",
+    "city": "Amsterdam",
+    "why": "Immersive installations for luxury brands, TouchDesigner shop"
+  },
+  {
+    "id": "field-io",
+    "name": "FIELD.io",
+    "url": "https://field.io",
+    "country": "GB",
+    "city": "London",
+    "why": "Generative design for luxury, creative coding at scale"
+  },
+  {
+    "id": "immersive-garden",
+    "name": "Immersive Garden",
+    "url": "https://immersive-g.com",
+    "country": "FR",
+    "city": "Paris",
+    "why": "WebGL and immersive web for luxury brands"
+  }
+]

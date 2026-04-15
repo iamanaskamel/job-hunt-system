@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example-studio",
+    "name": "Example Studio",
+    "url": "https://example-studio.com",
+    "country": "DE",
+    "city": "Berlin",
+    "note": "Saw their work on Vimeo, looks like they do luxury installations",
+    "suggested_at": "2026-04-15T00:00:00Z",
+    "status": "pending",
+    "similar_to": null
+  }
+]
